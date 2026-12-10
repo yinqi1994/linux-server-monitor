@@ -38,3 +38,11 @@ sudo java -jar linux-server-monitor-1.0.0.jar 8080
 
 - JDK 1.8 或更高版本。
 - Linux（x86 / ARM）；Docker、防火墙、日志等功能依赖主机上对应的命令与权限。
+
+## 打赏作者
+
+如果这个项目帮到了你，欢迎打赏支持。
+
+| 微信支付 | 支付宝 |
+| :---: | :---: |
+| ![微信支付](assets/wechat-pay.png) | ![支付宝](assets/alipay-pay.jpg) |
