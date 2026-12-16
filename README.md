@@ -1,4 +1,4 @@
-# Linux 服务器监控与运维管理面板
+<img width="2560" height="1271" alt="image" src="https://github.com/user-attachments/assets/e5d9d187-f2e1-4ebb-8bb4-f10de2601154" /># Linux 服务器监控与运维管理面板
 
 一个基于 **JDK 1.8** 的轻量级 Linux 服务器监控与运维管理 Web 程序。单 JAR 启动，零第三方依赖，内置嵌入式 HTTP 服务，可在 `x86_64` 与 `aarch64` / `armv7l` 架构的 Linux 主机上运行。
 
@@ -38,6 +38,13 @@ sudo java -jar linux-server-monitor-1.0.0.jar 8080
 
 - JDK 1.8 或更高版本。
 - Linux（x86 / ARM）；Docker、防火墙、日志等功能依赖主机上对应的命令与权限。
+
+## 运行截图
+
+<img width="2560" height="1271" alt="image" src="https://github.com/user-attachments/assets/c3cdc11d-f6b5-4e24-bdb9-db4292b29215" />
+
+
+
 
 ## 打赏作者
 
